@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Illustration of a shiny optical disc">
+<defs>
+<radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff"/><stop offset="0.18" stop-color="#e8edf3"/><stop offset="1" stop-color="#b9c4d2"/></radialGradient>
+<linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a6cff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#c026d3" stop-opacity=".5"/></linearGradient>
+</defs>
+<circle cx="200" cy="200" r="190" fill="url(#g)" stroke="#8795a6" stroke-width="3"/>
+<circle cx="200" cy="200" r="190" fill="url(#s)"/>
+<circle cx="200" cy="200" r="120" fill="none" stroke="#8795a6" stroke-opacity=".5"/>
+<circle cx="200" cy="200" r="150" fill="none" stroke="#8795a6" stroke-opacity=".35"/>
+<circle cx="200" cy="200" r="55" fill="#f5f7fa" stroke="#8795a6" stroke-width="3"/>
+<circle cx="200" cy="200" r="18" fill="#14202b"/>
+</svg>

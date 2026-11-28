@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Physical Media Matters</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="bar">
+<a class="brand" href="index.html">Physical Media Matters</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="collection.html">My Shelf</a></li><li><a href="ownership.html">Ownership</a></li><li><a href="labels.html">Labels &amp; Shops</a></li><li><a href="contact.html" class="current">Contact</a></li></ul></nav>
+<button id="themeBtn" type="button">Dark / Light</button>
+</div></header>
+<main>
+<h1>Contact</h1>
+<p>Have a recommendation for a label or shop? Send it along.</p>
+<form id="contactForm" novalidate>
+<span class="req">All fields required</span>
+<div class="mb-3 mt-3"><label for="name" class="form-label">Name</label><input type="text" class="form-control" id="name" required><div class="invalid-feedback">Please enter your name.</div></div>
+<div class="mb-3"><label for="email" class="form-label">Email</label><input type="email" class="form-control" id="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+<div class="mb-3"><label for="message" class="form-label">Message</label><textarea class="form-control" id="message" rows="4" required></textarea><div class="invalid-feedback">Please write a message.</div></div>
+<button type="submit" class="btn btn-primary">Send message</button>
+<div id="formMsg" class="alert alert-success" role="status"></div>
+</form>
+<h2 id="fairuse" class="mt-5">Fair Use and Credits</h2>
+<p>This is a non-commercial student project for IST 250 at Penn State. Titles, characters, logos, and cover art shown here belong to their respective owners and appear at reduced size only for commentary, criticism, and education, with my instructor&rsquo;s approval, under fair use (17 U.S.C. &sect; 107). Photos are my own. No endorsement by any studio or label is implied. Rights holders may contact me through the form to request removal.</p>
+</main>
+<footer class="site">&copy; 2026 Chase von Beulwitz &middot; Built for IST 250 &middot; Own what you love. &middot; <a href="contact.html#fairuse">Fair Use</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
